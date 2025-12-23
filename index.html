@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>homework_04</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div>
+      <p>
+        Застосовується до тегів p, вкладених у div, на першому рівні, вага 2*
+      </p>
+    </div>
+
+    <section>Селектор: section (тег), вага 1</section>
+
+    <div class="block">Селектор: .block (клас), вага 10</div>
+
+    <p id="unique">Селектор: #unique (id), вага 100</p>
+
+    <div data-item>Селектор: [data-item] (атрибут), вага 10</div>
+
+    <div>
+      <p>Селектор: div p (вкладений), вага 2</p>
+    </div>
+
+    <div>
+      <span> Селектор: div > span (дочірній), вага 2 </span>
+    </div>
+
+    <p class="text">Селектор: p.text (послідовність), вага 11</p>
+
+    <div class="box" data-color>
+      Селектор: .box[data-color] (клас + атрибут), вага 20
+    </div>
+
+    <div id="combo">Селектор: div#combo (тег + id), вага 101</div>
+
+    <div class="wrapper">
+      <p class="note">Селектор: .wrapper p.note (комбінація), вага 12</p>
+    </div>
+  </body>
+</html>

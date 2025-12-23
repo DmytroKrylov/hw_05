@@ -1,0 +1,53 @@
+div > p {
+  background-color: yellow;
+}
+
+/* 1. Селектор тегу — вага 1 */
+section {
+  background-color: lightblue;
+}
+
+/* 2. Селектор класу — вага 10 */
+.block {
+  background-color: lightgreen;
+}
+
+/* 3. Селектор id — вага 100 */
+#unique {
+  background-color: lightcoral;
+}
+
+/* 4. Атрибутний селектор — вага 10 */
+[data-item] {
+  background-color: lightgoldenrodyellow;
+}
+
+/* 5. Вкладений селектор — вага 2 (1 + 1) */
+div p {
+  background-color: lightpink;
+}
+
+/* 6. Дочірній селектор — вага 2 (1 + 1) */
+div > span {
+  background-color: lightskyblue;
+}
+
+/* 7. Послідовність селекторів (tag + class) — вага 11 */
+p.text {
+  background-color: lightseagreen;
+}
+
+/* 8. Комбінація class + attribute — вага 20 */
+.box[data-color] {
+  background-color: plum;
+}
+
+/* 9. Комбінація tag + id — вага 101 */
+div#combo {
+  background-color: khaki;
+}
+
+/* 10. Складений селектор (class + вкладеність + tag) — вага 12 */
+.wrapper p.note {
+  background-color: lightsalmon;
+}
